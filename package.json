@@ -1,0 +1,16 @@
+{
+  "name": "aula-um",
+  "version": "1.0.0",
+  "description": "Projeto simples de node",
+  "license": "ISC",
+  "author": "Adriel",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
